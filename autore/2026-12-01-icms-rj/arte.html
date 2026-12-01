@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0f1f3d;--orange:#e35b2c;--cream:#f8f4ee;--muted:#5d6880}
+body{width:1080px;height:1350px;background:var(--cream);font-family:'Inter',sans-serif;color:var(--navy);position:relative;overflow:hidden}
+.blob{position:absolute;width:1300px;height:1300px;border-radius:50%;background:#f9f5ef;left:-60px;top:-260px;box-shadow:0 0 0 2000px #f3ece2}
+.wrap{position:relative;padding:72px 80px 0}
+.top{display:flex;justify-content:space-between;align-items:center}
+.pill{background:var(--navy);color:#fff;border-radius:40px;height:60px;padding:0 30px 0 28px;display:flex;align-items:center;gap:16px;font-family:'Archivo Black';font-size:29px;letter-spacing:3px}
+.pill i{width:14px;height:14px;border-radius:50%;background:var(--orange);display:block}
+.date{font-family:'Inter';font-weight:800;font-size:25px;letter-spacing:2.5px;color:var(--muted)}
+.tag{display:inline-block;margin-top:40px;background:var(--orange);color:#fff;font-family:'Archivo Black';font-size:27px;letter-spacing:3px;padding:11px 24px;border-radius:12px}
+h1{font-family:'Inter Display';font-weight:900;font-size:88px;line-height:1;letter-spacing:-2.2px;margin-top:26px}
+h1 em{font-style:normal;color:var(--orange)}
+.cards{margin-top:44px;display:flex;flex-direction:column;gap:18px}
+.card{background:#fff;border-radius:26px;min-height:138px;display:flex;align-items:center;padding:22px 32px}
+.card b{width:250px;flex:none;font-family:'Archivo Black';font-size:21px;letter-spacing:3px;color:var(--muted);font-weight:400}
+.card p{font-family:'Inter';font-weight:700;font-size:33px;line-height:1.3;letter-spacing:-.6px}
+.foot{position:absolute;left:0;right:0;bottom:0;height:198px;background:var(--navy);padding:36px 80px 0}
+.cta{font-family:'Inter Display';font-weight:900;font-size:44px;letter-spacing:-.8px;color:#fff}
+.cta em{font-style:normal;color:#ff7a45}
+.rule{height:1px;background:rgba(255,255,255,.18);margin:24px 0 22px}
+.src{display:flex;justify-content:space-between;align-items:center;color:#c9cfdb;font-size:22px}
+.src strong{color:#fff;font-weight:800;font-size:27px}
+</style></head>
+<body>
+<div class="blob"></div>
+<div class="wrap">
+  <div class="top"><div class="pill"><i></i>AUTORE NEWS</div><div class="date">01/12/2026</div></div>
+  <div class="tag">SANCIONADO HOJE · ICMS RJ</div>
+  <h1>ICMS atrasado?<br>O Rio dá desconto<br>de <em>95% em juros<br>e multas.</em></h1>
+  <div class="cards">
+    <div class="card"><b>QUEM PODE</b><p>Empresas com ICMS em atraso no RJ, de fatos até 30/04/2026</p></div>
+    <div class="card"><b>O DESCONTO</b><p>95% nos juros e multas. O imposto em si é pago integral.</p></div>
+    <div class="card"><b>PAGAMENTO</b><p>Só à vista, até 5 dias úteis após o pedido. Limite: 30/12</p></div>
+  </div>
+</div>
+<div class="foot">
+  <div class="cta"><em>Tem débito de ICMS?</em> Fale com a Autore.</div>
+  <div class="rule"></div>
+  <div class="src"><span>Fonte: LC estadual nº 234/2026 · Decreto nº 50.569/2026</span><strong>@autorecontabilidade</strong></div>
+</div>
+</body></html>
